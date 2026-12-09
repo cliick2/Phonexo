@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phonexo – Everyday phone essentials, made simple</title>
+<meta name="claude:search" content="Landing page for Phonexo, a smartphone accessories brand. Covers cases, fast chargers, earbuds and screen guards, with a story section, FAQ, contact form area and a disclaimer. Looks like a clean modern e-commerce brand site in teal and sand colours.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f3ec;--surface:#ffffff;--ink:#16302e;--muted:#516765;--accent:#0f8b8d;--accent2:#e9b44c;--line:#dcd6c8;--soft:#e4f1ef;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c1b;--surface:#16292727;--ink:#eaf3f1;--muted:#9fb6b3;--accent:#3cc3c5;--accent2:#e9b44c;--line:#2a403e;--soft:#183230;--surface:#162826}}
+:root[data-theme="dark"]{--bg:#0f1c1b;--ink:#eaf3f1;--muted:#9fb6b3;--accent:#3cc3c5;--line:#2a403e;--soft:#183230;--surface:#162826}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7;font-size:17px}
+h1,h2,h3,nav,button,.btn{font-family:"Trebuchet MS","Segoe UI",Helvetica,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:14px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:8px}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;border:0;font-size:16px}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:64px 0 54px}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em}
+.lead{font-size:19px;color:var(--muted);max-width:52ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero svg{width:100%;height:auto;max-height:440px}
+section{padding:54px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.6vw,36px);margin:0 0 12px;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card svg{width:100%;height:120px;margin-bottom:12px;background:var(--soft);border-radius:12px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.split svg{width:100%;height:auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}
+.stat{background:var(--soft);border-radius:12px;padding:16px;font-family:"Trebuchet MS",sans-serif}
+.stat b{display:block;font-size:26px;color:var(--accent)}
+.stat span{font-size:14px;color:var(--muted)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;font-family:"Trebuchet MS",sans-serif}
+details p{margin:10px 0 0;color:var(--muted)}
+.contact{background:var(--soft);border-radius:20px;padding:34px;text-align:center}
+.disclaimer{font-size:14.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent2);border-radius:10px;padding:20px 22px}
+.disclaimer h2{font-size:20px}
+footer{padding:30px 0 40px;font-size:14px;color:var(--muted);text-align:center;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero,.split{grid-template-columns:1fr}.hero{padding-top:36px}nav ul{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top" aria-label="Phonexo home"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="7" y="2" width="14" height="24" rx="4" fill="#0f8b8d"/><circle cx="14" cy="22" r="1.5" fill="#f6f3ec"/><rect x="11" y="4.5" width="6" height="1.6" rx=".8" fill="#e9b44c"/></svg>Phonexo</a>
+<ul><li><a href="#products">Products</a></li><li><a href="#why">Why Phonexo</a></li><li><a href="#story">Our story</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#products">Shop essentials</a>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<div>
+<h1>Everything your phone needs, nothing it doesn’t.</h1>
+<p class="lead">Phonexo brings together dependable cases, chargers, earbuds and screen guards. Every product is designed to be simple to choose, comfortable to use and easy to trust.</p>
+<div class="cta"><a class="btn" href="#products">Explore products</a><a class="btn alt" href="#story">Read our story</a></div>
+<div class="stats"><div class="stat"><b>4</b><span>focused product lines</span></div><div class="stat"><b>12 months</b><span>care promise</span></div><div class="stat"><b>7 days</b><span>easy returns</span></div></div>
+</div>
+<svg viewBox="0 0 400 440" role="img" aria-label="Illustration of a smartphone with a charging cable and earbuds">
+<circle cx="200" cy="220" r="170" fill="var(--soft)"/>
+<rect x="120" y="50" width="160" height="320" rx="30" fill="#16302e"/>
+<rect x="130" y="64" width="140" height="292" rx="22" fill="#0f8b8d"/>
+<rect x="175" y="72" width="50" height="9" rx="4.5" fill="#16302e"/>
+<circle cx="200" cy="170" r="38" fill="#e9b44c"/>
+<path d="M186 170l10 10 20-22" stroke="#16302e" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="150" y="238" width="100" height="10" rx="5" fill="#ffffff" opacity=".85"/>
+<rect x="150" y="260" width="70" height="10" rx="5" fill="#ffffff" opacity=".55"/>
+<rect x="150" y="300" width="100" height="32" rx="16" fill="#16302e"/>
+<path d="M300 380c40-10 60-60 40-100" stroke="#e9b44c" stroke-width="8" fill="none" stroke-linecap="round"/>
+<rect x="290" y="372" width="26" height="18" rx="4" fill="#16302e"/>
+<circle cx="80" cy="330" r="18" fill="#16302e"/><circle cx="118" cy="344" r="18" fill="#16302e"/>
+<path d="M80 312c0-30 38-30 38 14" stroke="#16302e" stroke-width="4" fill="none"/>
+</svg>
+</div>
+</div>
+
+<section id="products"><div class="wrap">
+<h2>Our essentials</h2>
+<p class="sub">Four simple categories that cover daily phone life. Each one is built around comfort, durability and clear, honest descriptions.</p>
+<div class="grid">
+<div class="card"><svg viewBox="0 0 200 120" role="img" aria-label="Phone case"><rect x="72" y="12" width="56" height="96" rx="14" fill="#0f8b8d"/><rect x="80" y="20" width="40" height="80" rx="9" fill="#16302e"/><circle cx="92" cy="32" r="5" fill="#e9b44c"/></svg><h3>Slim protective cases</h3><p>Raised edges and a soft inner lining help guard against everyday bumps while keeping your phone easy to hold.</p></div>
+<div class="card"><svg viewBox="0 0 200 120" role="img" aria-label="Charger"><rect x="70" y="30" width="60" height="50" rx="10" fill="#16302e"/><rect x="86" y="14" width="8" height="18" fill="#e9b44c"/><rect x="106" y="14" width="8" height="18" fill="#e9b44c"/><path d="M100 46l-8 14h12l-6 14" stroke="#0f8b8d" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Fast, safe chargers</h3><p>Chargers designed with built-in temperature and overcurrent protection, so top-ups stay quick and worry-free.</p></div>
+<div class="card"><svg viewBox="0 0 200 120" role="img" aria-label="Earbuds"><circle cx="78" cy="56" r="20" fill="#0f8b8d"/><circle cx="122" cy="56" r="20" fill="#0f8b8d"/><rect x="72" y="70" width="8" height="32" rx="4" fill="#16302e"/><rect x="120" y="70" width="8" height="32" rx="4" fill="#16302e"/><circle cx="78" cy="56" r="7" fill="#e9b44c"/><circle cx="122" cy="56" r="7" fill="#e9b44c"/></svg><h3>Comfort-fit earbuds</h3><p>Lightweight earbuds with clear sound for calls, music and podcasts, plus multiple ear-tip sizes in the box.</p></div>
+<div class="card"><svg viewBox="0 0 200 120" role="img" aria-label="Screen guard"><rect x="66" y="10" width="68" height="100" rx="12" fill="#16302e"/><rect x="72" y="18" width="56" height="84" rx="6" fill="#0f8b8d" opacity=".5"/><path d="M80 90L120 26" stroke="#fff" stroke-width="5" opacity=".7" stroke-linecap="round"/></svg><h3>Clear screen guards</h3><p>Tempered glass guards with an easy alignment frame, helping reduce scratches while keeping your display crisp.</p></div>
+</div>
+</div></section>
+
+<section id="why"><div class="wrap">
+<h2>Why people choose Phonexo</h2>
+<p class="sub">We keep things honest and practical. Here is what you can expect from us.</p>
+<div class="grid">
+<div class="card"><h3>Clear information</h3><p>Plain-language descriptions, compatibility notes and care tips on every product, so you know exactly what you are getting.</p></div>
+<div class="card"><h3>Built to last</h3><p>We choose durable materials and test products for everyday wear such as pocket friction, cable bends and drops from desk height.</p></div>
+<div class="card"><h3>Responsible by design</h3><p>We aim to use recyclable packaging and to design products that you can keep for years rather than replace every season.</p></div>
+<div class="card"><h3>Helpful support</h3><p>Questions about fit or setup? Our support team replies in plain language and helps you pick the right product the first time.</p></div>
+</div>
+</div></section>
+
+<section id="story"><div class="wrap split">
+<svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a desk with a phone, cable and plant">
+<rect x="0" y="0" width="400" height="300" rx="20" fill="var(--soft)"/>
+<rect x="30" y="220" width="340" height="14" rx="7" fill="#16302e"/>
+<rect x="60" y="120" width="70" height="100" rx="12" fill="#0f8b8d"/><rect x="68" y="130" width="54" height="80" rx="7" fill="#16302e"/>
+<path d="M130 215c40 0 40-40 80-40s40 40 80 40" stroke="#e9b44c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="300" y="170" width="46" height="50" rx="8" fill="#e9b44c"/>
+<path d="M323 170c-20-30-10-60 0-70 10 10 20 40 0 70z" fill="#0f8b8d"/>
+</svg>
+<div>
+<h2>Our story</h2>
+<p>Phonexo began with a simple idea: phone accessories should be easy to understand. Too many shoppers face pages of confusing specifications and big claims that are hard to verify.</p>
+<p>We built Phonexo to change that. The name blends “phone” with “nexus”, a meeting point, because we want to be the place where everything your phone needs comes together in one trustworthy catalogue.</p>
+<p>Today we focus on a small range of essentials and do each one carefully. Fewer products, clearer choices and better care for the people who use them.</p>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Frequently asked questions</h2>
+<p class="sub">Quick answers to common questions.</p>
+<details><summary>Will Phonexo products fit my phone model?</summary><p>Each product page lists compatible models. If you are unsure, contact us with your phone model and we will help you choose.</p></details>
+<details><summary>What is your return policy?</summary><p>If you are not happy with an unused product, you can request a return within 7 days of delivery. Terms are shown at checkout.</p></details>
+<details><summary>Do the products come with a warranty?</summary><p>Yes, our care promise covers manufacturing defects for 12 months from purchase. Damage caused by misuse is not covered.</p></details>
+<details><summary>How should I charge my phone safely?</summary><p>Use a certified charger and cable, avoid covering the phone while charging, and stop using any cable that looks frayed or damaged.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact">
+<h2>Need help choosing?</h2>
+<p class="sub" style="margin-inline:auto">Tell us your phone model and what matters most to you. We will suggest the right products.</p>
+<a class="btn" href="mailto:hello@phonexo.example">hello@phonexo.example</a>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="disclaimer">
+<h2>Disclaimer</h2>
+<p>This page is for general information only. Phonexo product descriptions, features, prices, warranty and return terms shown here are illustrative and may change without notice. Product images are simplified illustrations and may differ from the actual items. Compatibility depends on your device model, so please confirm before buying. Always use accessories as directed in the manual, and follow local safety rules and regulations. Phonexo is not affiliated with any phone manufacturer, and all third-party brand names belong to their respective owners. Nothing on this page is professional, legal or safety advice.</p>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Phonexo. All rights reserved. Made for everyday phone users.</div></footer>
+</body>
+</html>
